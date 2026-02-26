@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "name": "Amazon EC2",
+    "fullName": "Amazon Elastic Compute Cloud",
+    "category": "Compute",
+    "description": "Secure and resizable compute capacity for virtually any workload",
+    "icon": "🖥️",
+    "features": [
+      "Wide selection of instance types",
+      "Auto Scaling",
+      "Pay-as-you-go pricing",
+      "Spot Instances for cost savings"
+    ],
+    "useCases": ["Web applications", "High-performance computing", "Machine learning", "Gaming servers"],
+    "pricing": "From $0.0116/hour",
+    "link": "https://aws.amazon.com/ec2/"
+  },
+  {
+    "id": 2,
+    "name": "Amazon S3",
+    "fullName": "Amazon Simple Storage Service",
+    "category": "Storage",
+    "description": "Object storage built to retrieve any amount of data from anywhere",
+    "icon": "🗄️",
+    "features": [
+      "99.999999999% durability",
+      "Multiple storage classes",
+      "Lifecycle policies",
+      "Versioning and replication"
+    ],
+    "useCases": ["Backup and restore", "Data lakes", "Static website hosting", "Content distribution"],
+    "pricing": "From $0.023/GB/month",
+    "link": "https://aws.amazon.com/s3/"
+  },
+  {
+    "id": 3,
+    "name": "Amazon RDS",
+    "fullName": "Amazon Relational Database Service",
+    "category": "Database",
+    "description": "Managed relational database service for MySQL, PostgreSQL, Oracle, SQL Server, and MariaDB",
+    "icon": "🗃️",
+    "features": [
+      "Automated backups",
+      "Multi-AZ deployment",
+      "Read replicas",
+      "Automatic patching"
+    ],
+    "useCases": ["Web applications", "E-commerce", "Mobile apps", "Enterprise applications"],
+    "pricing": "From $0.017/hour",
+    "link": "https://aws.amazon.com/rds/"
+  },
+  {
+    "id": 4,
+    "name": "AWS Lambda",
+    "fullName": "AWS Lambda",
+    "category": "Compute",
+    "description": "Run code without thinking about servers or clusters",
+    "icon": "⚡",
+    "features": [
+      "Event-driven execution",
+      "Automatic scaling",
+      "Pay per request",
+      "Supports multiple languages"
+    ],
+    "useCases": ["Real-time file processing", "API backends", "IoT backends", "Data processing"],
+    "pricing": "$0.20 per 1M requests",
+    "link": "https://aws.amazon.com/lambda/"
+  },
+  {
+    "id": 5,
+    "name": "Amazon DynamoDB",
+    "fullName": "Amazon DynamoDB",
+    "category": "Database",
+    "description": "Fast, flexible NoSQL database service for any scale",
+    "icon": "📊",
+    "features": [
+      "Single-digit millisecond latency",
+      "Automatic scaling",
+      "Built-in security",
+      "Global tables"
+    ],
+    "useCases": ["Mobile apps", "Gaming", "IoT", "Real-time bidding"],
+    "pricing": "$0.25/GB/month + requests",
+    "link": "https://aws.amazon.com/dynamodb/"
+  },
+  {
+    "id": 6,
+    "name": "Amazon CloudFront",
+    "fullName": "Amazon CloudFront",
+    "category": "Networking",
+    "description": "Fast content delivery network (CDN) service",
+    "icon": "🌐",
+    "features": [
+      "Global edge locations",
+      "DDoS protection",
+      "SSL/TLS support",
+      "Real-time metrics"
+    ],
+    "useCases": ["Website acceleration", "Video streaming", "API acceleration", "Software distribution"],
+    "pricing": "From $0.085/GB",
+    "link": "https://aws.amazon.com/cloudfront/"
+  },
+  {
+    "id": 7,
+    "name": "Amazon ECS",
+    "fullName": "Amazon Elastic Container Service",
+    "category": "Containers",
+    "description": "Fully managed container orchestration service",
+    "icon": "📦",
+    "features": [
+      "Fargate serverless option",
+      "Deep AWS integration",
+      "Service discovery",
+      "Load balancing"
+    ],
+    "useCases": ["Microservices", "Batch processing", "Machine learning", "Hybrid deployments"],
+    "pricing": "No additional charge (pay for resources)",
+    "link": "https://aws.amazon.com/ecs/"
+  },
+  {
+    "id": 8,
+    "name": "Amazon SageMaker",
+    "fullName": "Amazon SageMaker",
+    "category": "AI & ML",
+    "description": "Build, train, and deploy machine learning models at scale",
+    "icon": "🤖",
+    "features": [
+      "Jupyter notebooks",
+      "Built-in algorithms",
+      "Model training",
+      "One-click deployment"
+    ],
+    "useCases": ["Predictive analytics", "Computer vision", "NLP", "Recommendation systems"],
+    "pricing": "From $0.05/hour (notebooks)",
+    "link": "https://aws.amazon.com/sagemaker/"
+  },
+  {
+    "id": 9,
+    "name": "Amazon VPC",
+    "fullName": "Amazon Virtual Private Cloud",
+    "category": "Networking",
+    "description": "Isolated cloud resources in a virtual network",
+    "icon": "🔒",
+    "features": [
+      "Complete network control",
+      "Multiple connectivity options",
+      "Security groups",
+      "Network ACLs"
+    ],
+    "useCases": ["Secure workloads", "Multi-tier applications", "Hybrid cloud", "Disaster recovery"],
+    "pricing": "Free (pay for data transfer)",
+    "link": "https://aws.amazon.com/vpc/"
+  },
+  {
+    "id": 10,
+    "name": "Amazon SNS",
+    "fullName": "Amazon Simple Notification Service",
+    "category": "Application Integration",
+    "description": "Fully managed pub/sub messaging service",
+    "icon": "📢",
+    "features": [
+      "Push notifications",
+      "SMS and email",
+      "Message filtering",
+      "High throughput"
+    ],
+    "useCases": ["Mobile push notifications", "Email campaigns", "System alerts", "Fanout patterns"],
+    "pricing": "$0.50 per 1M requests",
+    "link": "https://aws.amazon.com/sns/"
+  },
+  {
+    "id": 11,
+    "name": "Amazon Bedrock",
+    "fullName": "Amazon Bedrock",
+    "category": "AI & ML",
+    "description": "Build and scale generative AI applications with foundation models",
+    "icon": "🧠",
+    "features": [
+      "Multiple foundation models",
+      "Private customization",
+      "Agents and knowledge bases",
+      "Enterprise-grade security"
+    ],
+    "useCases": ["Chatbots", "Content generation", "Code generation", "Summarization"],
+    "pricing": "Pay per token",
+    "link": "https://aws.amazon.com/bedrock/"
+  },
+  {
+    "id": 12,
+    "name": "Amazon EKS",
+    "fullName": "Amazon Elastic Kubernetes Service",
+    "category": "Containers",
+    "description": "Managed Kubernetes service",
+    "icon": "☸️",
+    "features": [
+      "Certified Kubernetes",
+      "Automatic updates",
+      "AWS integration",
+      "Fargate support"
+    ],
+    "useCases": ["Microservices", "Batch processing", "Machine learning", "Hybrid deployments"],
+    "pricing": "$0.10/hour per cluster",
+    "link": "https://aws.amazon.com/eks/"
+  }
+]
